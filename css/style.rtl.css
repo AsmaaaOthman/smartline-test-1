@@ -13,7 +13,7 @@
 
 :root {
     --primary: #aa6754;
-    --secondary: #5f3026;;
+    --secondary: #5f3026;
     --light: #F3F3F3;
     --white:#fff;
     --gray:#7d746c;
@@ -454,7 +454,7 @@
     position: relative;
     width: 50px;
     height: 50px;
-    margin: 15px 0;
+    margin: 15px 20px;
     display: flex;
     align-items: center;
     justify-content: center;
