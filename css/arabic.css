@@ -1,0 +1,55 @@
+/* Arabic (RTL) additions — loaded only when the site language is Arabic.
+   The layout itself comes from style.rtl.css / bootstrap.rtl.min.css,
+   which are mirrored copies of the original stylesheets. */
+
+@font-face { font-family: "Plex Arabic"; src: url("../vendor/fonts/plex-arabic-400.woff2") format("woff2"); font-weight: 400; font-display: swap; unicode-range: U+0600-06FF, U+0750-077F, U+08A0-08FF, U+FB50-FDFF, U+FE70-FEFF, U+200C-200F, U+060C, U+061B, U+061F; }
+@font-face { font-family: "Plex Arabic"; src: url("../vendor/fonts/plex-arabic-500.woff2") format("woff2"); font-weight: 500; font-display: swap; unicode-range: U+0600-06FF, U+0750-077F, U+08A0-08FF, U+FB50-FDFF, U+FE70-FEFF, U+200C-200F, U+060C, U+061B, U+061F; }
+@font-face { font-family: "Plex Arabic"; src: url("../vendor/fonts/plex-arabic-700.woff2") format("woff2"); font-weight: 700; font-display: swap; unicode-range: U+0600-06FF, U+0750-077F, U+08A0-08FF, U+FB50-FDFF, U+FE70-FEFF, U+200C-200F, U+060C, U+061B, U+061F; }
+
+html[dir="rtl"] body {
+    font-family: "Plex Arabic", "Poppins", system-ui, sans-serif;
+    line-height: 1.8;
+}
+
+html[dir="rtl"] :is(h1, .h1, h2, .h2, h3, .h3, h4, .h4, h5, .h5, h6, .h6, .btn, .navbar-light .navbar-nav .nav-link, .display-1, .display-6) {
+    font-family: "Plex Arabic", "Roboto", sans-serif;
+    letter-spacing: 0 !important;
+    line-height: 1.4;
+}
+
+/* Arabic has no letter case; keep uppercase only for Latin words */
+html[dir="rtl"] .text-uppercase { letter-spacing: 0; }
+
+/* Arrows should point in the reading direction */
+html[dir="rtl"] .bi-arrow-right::before,
+html[dir="rtl"] .bi-arrow-left::before,
+html[dir="rtl"] .bi-chevron-right::before,
+html[dir="rtl"] .bi-chevron-double-right::before { display: inline-block; transform: scaleX(-1); }
+
+/* Phone numbers and e-mails stay left-to-right inside Arabic text */
+html[dir="rtl"] .ltr-text { direction: ltr; unicode-bidi: isolate; display: inline-block; }
+
+.lang-switch { white-space: nowrap; }
+
+/* ------------------------------------------------------------------
+   Entrance animations come from the opposite side in Arabic.
+   (No !important: WOW.js reads this value once, then animates with it.)
+   ------------------------------------------------------------------ */
+html[dir="rtl"] .animate__fadeInLeft,        html[dir="rtl"] .fadeInLeft        { animation-name: fadeInRight; }
+html[dir="rtl"] .animate__fadeInRight,       html[dir="rtl"] .fadeInRight       { animation-name: fadeInLeft; }
+html[dir="rtl"] .animate__fadeInLeftBig,     html[dir="rtl"] .fadeInLeftBig     { animation-name: fadeInRightBig; }
+html[dir="rtl"] .animate__fadeInRightBig,    html[dir="rtl"] .fadeInRightBig    { animation-name: fadeInLeftBig; }
+html[dir="rtl"] .animate__slideInLeft,       html[dir="rtl"] .slideInLeft       { animation-name: slideInRight; }
+html[dir="rtl"] .animate__slideInRight,      html[dir="rtl"] .slideInRight      { animation-name: slideInLeft; }
+html[dir="rtl"] .animate__bounceInLeft,      html[dir="rtl"] .bounceInLeft      { animation-name: bounceInRight; }
+html[dir="rtl"] .animate__bounceInRight,     html[dir="rtl"] .bounceInRight     { animation-name: bounceInLeft; }
+html[dir="rtl"] .animate__zoomInLeft,        html[dir="rtl"] .zoomInLeft        { animation-name: zoomInRight; }
+html[dir="rtl"] .animate__zoomInRight,       html[dir="rtl"] .zoomInRight       { animation-name: zoomInLeft; }
+html[dir="rtl"] .animate__backInLeft,        html[dir="rtl"] .backInLeft        { animation-name: backInRight; }
+html[dir="rtl"] .animate__backInRight,       html[dir="rtl"] .backInRight       { animation-name: backInLeft; }
+html[dir="rtl"] .animate__lightSpeedInLeft,  html[dir="rtl"] .lightSpeedInLeft  { animation-name: lightSpeedInRight; }
+html[dir="rtl"] .animate__lightSpeedInRight, html[dir="rtl"] .lightSpeedInRight { animation-name: lightSpeedInLeft; }
+html[dir="rtl"] .animate__fadeInTopLeft,     html[dir="rtl"] .fadeInTopLeft     { animation-name: fadeInTopRight; }
+html[dir="rtl"] .animate__fadeInTopRight,    html[dir="rtl"] .fadeInTopRight    { animation-name: fadeInTopLeft; }
+html[dir="rtl"] .animate__fadeInBottomLeft,  html[dir="rtl"] .fadeInBottomLeft  { animation-name: fadeInBottomRight; }
+html[dir="rtl"] .animate__fadeInBottomRight, html[dir="rtl"] .fadeInBottomRight { animation-name: fadeInBottomLeft; }
