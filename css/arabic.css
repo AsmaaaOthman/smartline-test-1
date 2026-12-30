@@ -2,17 +2,17 @@
    The layout itself comes from style.rtl.css / bootstrap.rtl.min.css,
    which are mirrored copies of the original stylesheets. */
 
-@font-face { font-family: "Plex Arabic"; src: url("../vendor/fonts/plex-arabic-400.woff2") format("woff2"); font-weight: 400; font-display: swap; unicode-range: U+0600-06FF, U+0750-077F, U+08A0-08FF, U+FB50-FDFF, U+FE70-FEFF, U+200C-200F, U+060C, U+061B, U+061F; }
-@font-face { font-family: "Plex Arabic"; src: url("../vendor/fonts/plex-arabic-500.woff2") format("woff2"); font-weight: 500; font-display: swap; unicode-range: U+0600-06FF, U+0750-077F, U+08A0-08FF, U+FB50-FDFF, U+FE70-FEFF, U+200C-200F, U+060C, U+061B, U+061F; }
-@font-face { font-family: "Plex Arabic"; src: url("../vendor/fonts/plex-arabic-700.woff2") format("woff2"); font-weight: 700; font-display: swap; unicode-range: U+0600-06FF, U+0750-077F, U+08A0-08FF, U+FB50-FDFF, U+FE70-FEFF, U+200C-200F, U+060C, U+061B, U+061F; }
+@font-face { font-family: "Zain"; src: url("../vendor/fonts/zain-arabic-400.woff2") format("woff2"); font-weight: 400 600; font-display: swap; unicode-range: U+0600-06FF, U+0750-077F, U+08A0-08FF, U+FB50-FDFF, U+FE70-FEFF, U+200C-200F, U+060C, U+061B, U+061F; }
+@font-face { font-family: "Zain"; src: url("../vendor/fonts/zain-arabic-700.woff2") format("woff2"); font-weight: 700; font-display: swap; unicode-range: U+0600-06FF, U+0750-077F, U+08A0-08FF, U+FB50-FDFF, U+FE70-FEFF, U+200C-200F, U+060C, U+061B, U+061F; }
+@font-face { font-family: "Zain"; src: url("../vendor/fonts/zain-arabic-800.woff2") format("woff2"); font-weight: 800 900; font-display: swap; unicode-range: U+0600-06FF, U+0750-077F, U+08A0-08FF, U+FB50-FDFF, U+FE70-FEFF, U+200C-200F, U+060C, U+061B, U+061F; }
 
 html[dir="rtl"] body {
-    font-family: "Plex Arabic", "Poppins", system-ui, sans-serif;
+    font-family: "Zain", "Poppins", system-ui, sans-serif;
     line-height: 1.8;
 }
 
 html[dir="rtl"] :is(h1, .h1, h2, .h2, h3, .h3, h4, .h4, h5, .h5, h6, .h6, .btn, .navbar-light .navbar-nav .nav-link, .display-1, .display-6) {
-    font-family: "Plex Arabic", "Roboto", sans-serif;
+    font-family: "Zain", "Roboto", sans-serif;
     letter-spacing: 0 !important;
     line-height: 1.4;
 }
